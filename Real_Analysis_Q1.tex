@@ -1,0 +1,42 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+
+\title{Real analysis.Q1}
+\author{Gulshan Ara}
+\date{January 2027}
+
+\begin{document}
+
+\maketitle
+Let us try solving a question from CSIR NET Mathematical Sciences Model paper. The question is based on the topic Sequence and Series from Real Analysis.\\
+\section{Question}
+
+ The sequence \(a_n = \frac{1}{n^2} + \frac{1}{(n+1)^2} + \dots + \frac{1}{(2n)^2}\) 
+\begin{enumerate}
+    \item converges to 0.
+    \item converges to \(\frac{1}{2}\)
+    \item converges to \(\frac{1}{4}\)
+    \item does not converge.
+
+\end{enumerate}
+\subsection{Solution 1}
+It is clear that the given sequence is the difference between the partial sums \(S_{2n}\) and \(S_{n-1}\) of the convergent series \( \sum_{k=1}^{\infty} \frac{1}{k^2}\). Both sequences converge to the same limit; hence, their difference converges to zero.
+
+\subsection{Solution 2}
+Each term of the sequence is less than or equal to \(\frac{1}{n^2}\)\\
+
+
+\(a_n = \frac{1}{n^2} + \frac{1}{(n+1)^2} + \dots + \frac{1}{(2n)^2}\)\\
+
+
+\(\leq  \frac{1}{n^2}+\frac{1}{n^2}+\dots+\frac{1}{n^2}\quad\quad (n+1)\quad times\)\\ 
+
+
+\(=(n+1)\times \frac{1}{n^2} = \frac{1}{n}+\frac{1}{n^2} \to 0 \quad as \quad n \to \infty.\)\\
+
+
+
+So, option 1 is true.
+
+\end{document}
